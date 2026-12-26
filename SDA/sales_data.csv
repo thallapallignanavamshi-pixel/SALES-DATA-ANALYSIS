@@ -1,0 +1,17 @@
+
+Date,Product,Category,City,Quantity,Price
+2026-01-05,Laptop,Electronics,Hyderabad,2,50000
+2026-01-10,Mouse,Accessories,Chennai,10,500
+2026-01-15,Keyboard,Accessories,Hyderabad,5,1200
+2026-02-03,Mobile,Electronics,Bangalore,3,20000
+2026-02-12,Laptop,Electronics,Chennai,1,50000
+2026-02-20,Mouse,Accessories,Hyderabad,15,500
+2026-03-02,Monitor,Electronics,Bangalore,4,12000
+2026-03-10,Mobile,Electronics,Hyderabad,5,20000
+2026-03-18,Keyboard,Accessories,Chennai,8,1200
+2026-04-05,Laptop,Electronics,Bangalore,2,50000
+2026-04-12,Monitor,Electronics,Hyderabad,3,12000
+2026-04-20,Mouse,Accessories,Chennai,20,500
+2026-05-03,Mobile,Electronics,Chennai,4,20000
+2026-05-15,Keyboard,Accessories,Bangalore,10,1200
+2026-05-25,Monitor,Electronics,Hyderabad,6,12000
